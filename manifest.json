@@ -1,0 +1,10 @@
+{
+    "id": "com.writernaut.google-docs-import",
+    "name": "Google Docs Import",
+    "description": "Import a public Google Doc as chapters and scenes.",
+    "author": "Writernaut",
+    "version": "1.0.0",
+    "systemImage": "doc.text.below.ecg",
+    "category": "integration",
+    "pluginType": "native"
+}
